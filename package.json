@@ -1,0 +1,26 @@
+{
+  "name": "uzbek-fastfood-realtime-assistant",
+  "version": "1.0.0",
+  "description": "OpenAI Realtime API WebRTC voice assistant for Uzbek fastfood ordering.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "openai",
+    "realtime",
+    "webrtc",
+    "voice",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
